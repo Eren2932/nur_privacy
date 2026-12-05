@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nur — Политика конфиденциальности / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --ink: #14161d;
+      --muted: #525866;
+      --border: #e4e6ec;
+      --accent: #1d4ed8;
+      --accent-soft: #eef3ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e14;
+        --surface: #141722;
+        --ink: #f1f3f8;
+        --muted: #a0a8ba;
+        --border: #252a3a;
+        --accent: #6b93ff;
+        --accent-soft: #1a233d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+    .pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+    }
+    @media (max-width: 560px) {
+      main { padding: 20px 16px; }
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.4rem;
+      letter-spacing: -0.01em;
+    }
+    .meta {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.05rem;
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    .summary {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    noscript .noscript-note {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Nur</h1>
+        <span class="pkg">com.nur.prayer</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language / Язык">
+        <button type="button" id="btn-ru" aria-pressed="true" onclick="setLang('ru')">Русский</button>
+        <button type="button" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main>
+      <noscript>
+        <style>[data-lang] { display: block !important; } [data-lang="en"] { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }</style>
+      </noscript>
+
+      <article data-lang="ru" class="active" lang="ru">
+        <h2>Политика конфиденциальности</h2>
+        <p class="meta">Приложение: <strong>Nur</strong> (<code>com.nur.prayer</code>) · Дата вступления в силу: 5 декабря 2026 г.</p>
+
+        <div class="summary">
+          <strong>Коротко:</strong> Nur работает локально на вашем устройстве. Приложение не содержит рекламы, систем аналитики, рекламных идентификаторов и сторонних трекеров, не требует регистрации и не передаёт ваши данные разработчику или третьим лицам.
+        </div>
+
+        <h3>1. Какие данные использует приложение</h3>
+        <ul>
+          <li><strong>Местоположение (по желанию пользователя):</strong> используется <em>только при открытом приложении</em> (фоновый доступ к геолокации не запрашивается) исключительно для расчёта времени намаза, определения часового пояса и направления Кыблы. Вы можете вообще не выдавать доступ к геолокации и выбрать город вручную из встроенной офлайн-базы городов.</li>
+          <li><strong>Определение названия населённого пункта (системный Geocoder):</strong> при включённом автоопределении местоположения приложение может однократно обратиться к системному сервису Android <code>Geocoder</code>, чтобы показать название города/улицы для текущей точки. В зависимости от прошивки устройства системный <code>Geocoder</code> может передавать координаты поставщику геокодирования ОС (например, сервисам Google). Расчёт времени намаза и Кыблы выполняется полностью офлайн и не зависит от этого запроса.</li>
+          <li><strong>Системный диалог включения геолокации:</strong> библиотека <code>play-services-location</code> используется исключительно для показа системного диалога включения геолокации, если она отключена на телефоне; сами координаты считываются через системный <code>LocationManager</code>.</li>
+          <li><strong>Локальное хранилище на устройстве:</strong> настройки расчёта, выбранный город или последние координаты, параметры уведомлений и звука азана, язык интерфейса, выбранные обои и иконка, закладки и прогресс чтения Корана, счётчики зикра и азкаров, прогресс курса арабского чтения и чтение 99 имён хранятся локально во внутренней памяти устройства (Android DataStore и SharedPreferences).</li>
+          <li><strong>Отчёты о сбоях:</strong> при непредвиденной ошибке стек вызова, модель устройства, версия Android и выбранный язык сохраняются <em>локально</em> в файл внутри памяти приложения (без ваших координат и персональных данных). Отчёт никогда не отправляется автоматически — вы можете при желании скопировать его вручную и прислать разработчику.</li>
+        </ul>
+
+        <h3>2. Сетевые запросы, реклама и передача данных</h3>
+        <ul>
+          <li>Приложение <strong>не имеет собственного сервера</strong> и не выполняет прямых HTTP/HTTPS-запросов.</li>
+          <li>Разрешение <code>INTERNET</code> объявлено только для корректной работы системного <code>Geocoder</code> Android.</li>
+          <li>В приложении <strong>нет</strong> рекламы, аналитических SDK, систем отслеживания, встроенного <code>WebView</code> и продажи данных третьим лицам.</li>
+          <li>Если вы пользуетесь функцией «Поделиться» (аят, календарь, карточка дня), изображение создаётся локально во временной папке кэша и передаётся только в выбранное вами приложение через системное меню Android.</li>
+          <li>Для озвучивания отдельных слов в разделе обучения приложение при отсутствии встроенной записи может использовать установленный на телефоне системный синтезатор речи (Text-to-Speech).</li>
+        </ul>
+
+        <h3>3. Разрешения Android</h3>
+        <ul>
+          <li><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code> — определение координат для расчёта времени намаза и Кыблы (только на переднем плане и только с вашего согласия).</li>
+          <li><code>POST_NOTIFICATIONS</code> — показ уведомлений о наступлении времени намаза и предварительных напоминаний.</li>
+          <li><code>SCHEDULE_EXACT_ALARM</code> — точный запуск уведомлений и азана вовремя (по желанию пользователя; без этого разрешения используется стандартный резервный будильник Android).</li>
+          <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — воспроизведение азана в активном сервисе с кнопкой «Остановить» в уведомлении.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code> — автоматическое восстановление расписания уведомлений после перезагрузки устройства или смены часового пояса, а также вибрация.</li>
+          <li><code>INTERNET</code> — только для системного <code>Geocoder</code> Android при автоопределении адреса.</li>
+        </ul>
+
+        <h3>4. Хранение и удаление данных</h3>
+        <p>Все данные хранятся исключительно на вашем устройстве (и могут резервироваться стандартным системным Android Auto Backup, если эта опция включена в настройках вашего телефона). Вы можете в любой момент отозвать доступ к геолокации в настройках Android, переключиться на ручной выбор города либо полностью удалить все данные, очистив хранилище приложения или удалив Nur с устройства.</p>
+
+        <h3>5. Конфиденциальность детей</h3>
+        <p>Приложение не содержит аккаунтов, рекламы и механизмов сбора данных и безопасно для пользователей любого возраста.</p>
+
+        <h3>6. Изменения политики</h3>
+        <p>При обновлении функциональности политика конфиденциальности может обновляться. Актуальная версия всегда публикуется на этой странице с указанием даты вступления в силу.</p>
+
+        <h3>7. Контакты разработчика</h3>
+        <p>По всем вопросам, связанным с конфиденциальностью и работой приложения Nur, свяжитесь с разработчиком по электронной почте: <a href="mailto:devziz459@gmail.com">devziz459@gmail.com</a></p>
+      </article>
+
+      <article data-lang="en" lang="en">
+        <h2>Privacy Policy</h2>
+        <p class="meta">Application: <strong>Nur</strong> (<code>com.nur.prayer</code>) · Effective date: December 5, 2026</p>
+
+        <div class="summary">
+          <strong>In short:</strong> Nur works locally on your device. The app contains no ads, no analytics, no advertising IDs, and no third-party trackers. It requires no account and does not collect, sell, or transmit your personal data to the developer or third parties.
+        </div>
+
+        <h3>1. Data Used by the App</h3>
+        <ul>
+          <li><strong>Location (optional, user opt-in):</strong> accessed <em>only in the foreground</em> (background location is never requested) strictly to compute local prayer times, time zone, and Qibla direction. You may decline location access entirely and choose a city manually from the bundled offline city database.</li>
+          <li><strong>Optional place-name lookup (Android system Geocoder):</strong> when automatic device location is enabled, the app may invoke Android's built-in <code>Geocoder</code> API on a best-effort basis to display a human-readable locality or street label. Depending on your device and OS implementation, the system geocoder may send coordinates to the OS geocoding provider (such as Google Play Services). Prayer time and Qibla calculations run completely offline and do not depend on this lookup.</li>
+          <li><strong>Location settings dialog:</strong> <code>play-services-location</code> is used solely to display the system dialog prompting you to turn on device location when disabled; actual fixes are retrieved via Android's <code>LocationManager</code>.</li>
+          <li><strong>On-device storage:</strong> calculation preferences, chosen city or last coordinates, notification and adhan sound settings, interface language, selected wallpaper and launcher icon, Quran reading progress and bookmarks, Dhikr/Azkar counters, Arabic reading course progress, and 99 Names reading state are stored strictly locally on your device (Android DataStore and SharedPreferences).</li>
+          <li><strong>Local crash reports:</strong> if an unhandled crash occurs, basic diagnostic details (device manufacturer/model, Android version, app language, and stack trace — never coordinates or personal identifiers) are saved locally on your device. Crash reports are never uploaded automatically; they leave your device only if you choose to copy and send them manually.</li>
+        </ul>
+
+        <h3>2. Network Activity, Ads, and Data Sharing</h3>
+        <ul>
+          <li>Nur has <strong>no backend servers</strong> and makes <strong>no direct HTTP/HTTPS network requests</strong>.</li>
+          <li>The <code>INTERNET</code> permission is declared solely so Android's system <code>Geocoder</code> backend can function when automatic location is enabled.</li>
+          <li>The app includes <strong>no</strong> advertisements, analytics SDKs, telemetry, <code>WebView</code>, or data brokering.</li>
+          <li>When you tap "Share" (ayah card, calendar, or daily story), the image is rendered locally in temporary app cache and shared only with the destination app you choose via Android's system share sheet.</li>
+          <li>In the Arabic reading course, when no bundled recording is available for a word, the app may invoke your device's system Text-to-Speech (TTS) engine.</li>
+        </ul>
+
+        <h3>3. Android Permissions</h3>
+        <ul>
+          <li><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code> — compute prayer times and Qibla direction (foreground only, optional).</li>
+          <li><code>POST_NOTIFICATIONS</code> — deliver prayer time alerts and pre-prayer reminders.</li>
+          <li><code>SCHEDULE_EXACT_ALARM</code> — deliver prayer alerts and adhan on time (optional; if not granted, Android's standard fallback scheduling is used).</li>
+          <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — play the adhan audio reliably with an ongoing notification and a Stop button.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code> — restore scheduled prayer alerts after device reboot or time-zone changes, and provide vibration alerts.</li>
+          <li><code>INTERNET</code> — used only by Android's system <code>Geocoder</code> for optional address labeling.</li>
+        </ul>
+
+        <h3>4. Data Retention and Deletion</h3>
+        <p>All app data remains exclusively on your device (and may be included in standard Android Auto Backup if enabled in your device's system settings). You can revoke location permission at any time in Android settings, switch to manual city selection, or permanently erase all stored data by clearing app storage or uninstalling Nur.</p>
+
+        <h3>5. Children's Privacy</h3>
+        <p>Nur has no accounts, no ads, and no personal data collection, making it suitable for users of all ages.</p>
+
+        <h3>6. Policy Updates</h3>
+        <p>This policy may be updated if app features change. The latest version is always available on this page with its effective date.</p>
+
+        <h3>7. Developer Contact</h3>
+        <p>If you have any questions about privacy or the Nur app, please contact the developer by email: <a href="mailto:devziz459@gmail.com">devziz459@gmail.com</a></p>
+      </article>
+    </main>
+
+    <footer>
+      Nur · <code>com.nur.prayer</code>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var target = lang === 'en' ? 'en' : 'ru';
+      document.documentElement.lang = target;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('active', el.getAttribute('data-lang') === target);
+      });
+      document.getElementById('btn-ru').setAttribute('aria-pressed', String(target === 'ru'));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(target === 'en'));
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'ru') {
+        setLang(q);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('ru')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
